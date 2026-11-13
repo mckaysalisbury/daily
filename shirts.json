@@ -3017,9 +3017,16 @@
         {
             "id": "918220f7-12a4-492d-91ac-0ce509aa331d",
             "name": "Captain America Shield - Brush",
-            "keywords": ["Captain America", "shield", "brush", "swipe"],
             "text": [],
+            "keywords": ["Captain America", "shield", "brush", "swipe"],
             "dates": ["2026-09-29"]
+        },
+        {
+            "id": "176be95c-8ebd-4b31-940a-84b55a01c3ad",
+            "name": "Starfleet Command",
+            "text": [],
+            "keywords": ["Star Trek", "delta"],
+            "dates": ["2026-10-12"]
         }
     ]
 }
