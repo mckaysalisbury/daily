@@ -3701,7 +3701,7 @@
             "keywords": ["books", "movies", "Harry Potter", "Wizarding World", "Potterverse", "advent calendar", "2019", "Hogwarts", "architect", "statue", "scroll"],
             "item": "hp204",
             "set": 75964,
-            "dates": ["2022-12-12"]
+            "dates": ["2022-12-12", "2026-10-13"]
         },
         {
             "id": "ec29e112-ed0d-4a2d-afd7-29bcc3fa18ae",
@@ -5508,7 +5508,7 @@
         {
             "id": "7c02e5bb-6d35-45c0-97a0-7e5f6f4a89e5",
             "name": "Greef Karga - Black Magistrate Robe, Dark Brown Printed Legs, Gray Beard",
-            "keywords": ["Star Wars", "The Mandalorian", "Greef Karga", "magistrate", "robe", "beard"],
+            "keywords": ["Star Wars", "The Mandalorian", "Greef Karga", "magistrate", "robe", "beard", "beskar", "beskar ingot"],
             "actor": "Carl Weathers",
             "item": "sw1156",
             "notes": "This is from Galactic Book of Fun! (with book id that will likely be b22sw02en?)",
