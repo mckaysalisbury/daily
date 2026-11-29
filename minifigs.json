@@ -5534,7 +5534,8 @@
             "id": "c1e799bb-b2aa-4b33-908c-42ceb80b93cb",
             "name": "Thelonious",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Thelonious"],
-            "item": "col485",
+            "actor": "Christopher Knights",
+            "item": "colshr01",
             "set": 71053,
             "dates": []
         },
@@ -5542,7 +5543,8 @@
             "id": "f43c8d43-0985-4c1e-954d-9fe48ad3503a",
             "name": "Puss in Boots",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Puss in Boots", "cat", "boots", "hat", "sword"],
-            "item": "col486",
+            "actor": "Antonio Banderas",
+            "item": "colshr02",
             "set": 71053,
             "dates": []
         },
@@ -5550,7 +5552,8 @@
             "id": "3e3f9a83-e0f9-4ef0-a7a1-2f3e2f918942",
             "name": "Gingy",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Gingy", "gingerbread man", "cookie"],
-            "item": "col487",
+            "actor": "Conrad Vernon",
+            "item": "colshr03",
             "set": 71053,
             "dates": []
         },
@@ -5558,7 +5561,8 @@
             "id": "06f9147b-f907-42bb-b52e-0f46a1d5de7d",
             "name": "Shrek",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "ogre"],
-            "item": "col488",
+            "actor": "Mike Myers",
+            "item": "colshr04",
             "set": 71053,
             "dates": []
         },
@@ -5566,7 +5570,7 @@
             "id": "65c61e45-467f-4061-a30c-372c4d2c55ef",
             "name": "Dragon",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Dragon", "donkey", "wings"],
-            "item": "col489",
+            "item": "colshr05",
             "set": 71053,
             "dates": []
         },
@@ -5574,7 +5578,8 @@
             "id": "7c7de610-9539-4b7f-8e28-c77aa3464f85",
             "name": "Fiona and Donkey",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Fiona", "Donkey"],
-            "item": "col490",
+            "actor": "Cameron Diaz",
+            "item": "colshr06",
             "set": 71053,
             "dates": []
         },
@@ -5582,7 +5587,8 @@
             "id": "2d31eb08-14e3-4d17-bb3e-82a0600826f0",
             "name": "Merlin",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Merlin", "wizard", "magic"],
-            "item": "col491",
+            "actor": "Eric Idle",
+            "item": "colshr07",
             "set": 71053,
             "dates": []
         },
@@ -5590,7 +5596,8 @@
             "id": "d0819d1a-f9b5-4b20-827d-dbac89044bf6",
             "name": "Pinocchio",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Pinocchio", "puppet"],
-            "item": "col492",
+            "actor": "Cody Cameron",
+            "item": "colshr08",
             "set": 71053,
             "dates": []
         },
@@ -5598,7 +5605,8 @@
             "id": "9a9bcbbf-af3a-4b64-b95f-8ee248cb4de0",
             "name": "Big Bad Wolf",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Big Bad Wolf", "wolf", "grandma"],
-            "item": "col493",
+            "actor": "Aron Warner",
+            "item": "colshr09",
             "set": 71053,
             "dates": []
         },
@@ -5606,7 +5614,8 @@
             "id": "c3b90d76-1dbd-46dd-a4b1-6c1c4d32062b",
             "name": "Lord Farquaad",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Lord Farquaad", "villain", "king"],
-            "item": "col494",
+            "actor": "John Lithgow",
+            "item": "colshr10",
             "set": 71053,
             "dates": []
         },
@@ -5614,7 +5623,8 @@
             "id": "d4fb8dcb-6cb1-4fbe-9c19-5e7ae3e315a2",
             "name": "Fairy Godmother",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Fairy Godmother", "fairy", "magic", "wand"],
-            "item": "col495",
+            "actor": "Jennifer Saunders",
+            "item": "colshr11",
             "set": 71053,
             "dates": []
         },
@@ -5622,7 +5632,8 @@
             "id": "dc7265e6-b796-4067-9b7c-eeac54b49bd6",
             "name": "Prince Charming",
             "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Prince Charming", "prince"],
-            "item": "col496",
+            "actor": "Rupert Everett",
+            "item": "colshr12",
             "set": 71053,
             "dates": []
         }
