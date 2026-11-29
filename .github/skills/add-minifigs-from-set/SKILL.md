@@ -22,11 +22,14 @@ Add one or more entries to minifigs.json from a LEGO set while matching this rep
 - Do not alter unrelated records.
 
 ## Source Strategy
-- For standard (non-CMF) sets, use a single BrickLink set inventory URL as the default source:
+- For standard (non-CMF) sets, use the BrickLink minifigure inventory as the default source:
   - `https://www.bricklink.com/catalogItemInv.asp?S=<set-number>-1&viewItemType=M`
 - Treat the BrickLink minifigure inventory as authoritative for item IDs and base minifigure names.
-- Only use additional sources when needed (for example page unavailable, unclear naming preference, or ambiguous variant handling).
-- For CMF series, continue using sub-set level listings and names per CMF guidance.
+- For CMF series, get the individual character rows from the complete random set inventory:
+  - `https://www.bricklink.com/catalogItemInv.asp?S=<set-number>-1`
+- Use only direct page retrieval for catalog data. Do not use search-engine results to infer inventory contents, and do not use a browser or curl to retrieve them unless the user asks.
+- If BrickLink returns a WAF/challenge or otherwise withholds the inventory, do not bypass it or infer IDs from numbering patterns. Ask the user for the inventory rows/item codes, or ask before using an alternative source.
+- Use additional reliable sources for unclear character names, actor credits, or variant handling, not as a substitute for unverified BrickLink item IDs.
 
 ## Procedure
 1. Inspect current patterns in minifigs.json.
@@ -37,7 +40,14 @@ Add one or more entries to minifigs.json from a LEGO set while matching this rep
 - Set and sub-set names
 - Minifig item IDs (for example col###, sh####, sw####)
 - Any aliases useful for keywords
-- For non-CMF sets, start from the BrickLink inventory page and avoid extra web requests unless other information is needed.
+- For standard sets, read the minifigure item number and base name from the set inventory.
+- For CMF sets:
+  1. Read the character names and sub-set item codes from the complete random set inventory.
+  2. Treat each sub-set code in that table as a set/item code, not as the minifigure ID.
+  3. Open each sub-set inventory using `https://www.bricklink.com/catalogItemInv.asp?S=<sub-set-code>&viewItemType=M` and record the minifigure item ID shown there.
+  4. If needed, verify the ID and BrickLink base name at `https://www.bricklink.com/v2/catalog/catalogitem.page?M=<minifigure-id>`.
+  5. Match every recorded minifigure ID back to its sub-set name. Never assume IDs are sequential or that the inventory row's sub-set code is itself the minifigure ID.
+- For media-based characters, look up the credited original-language performer (voice actor for animated characters) and include `actor` when verified. Leave it out for non-speaking characters unless a vocal performer is explicitly credited. When a sub-set title mentions a companion or accessory but the inventory identifies one minifigure, use the actor for the character represented by that minifigure.
 4. Build entry objects:
 - Required fields: id, name, keywords, dates, item, set
   - For keywords, be sure to include the following, but only if applicable:
@@ -65,7 +75,8 @@ Add one or more entries to minifigs.json from a LEGO set while matching this rep
 - No duplicate id values (generate a new UUID v4 for each new entry)
 - No trailing commas or malformed JSON
 - No accidental date insertion
-- Item IDs correspond to the selected set/sub-set
+- Every item ID is verified from the minifigure inventory, not inferred from a sub-set code or numbering pattern
+- Names and actor credits correspond to the minifigure represented
 
 ## References
 - Pattern notes: [CMF and Set Conventions](./references/conventions.md)

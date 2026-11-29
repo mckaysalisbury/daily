@@ -14,11 +14,16 @@ Input format:
 Execution requirements:
 1. Parse the set number from the `Set:` field.
 2. Populate the minifigs.json file for all minifig entries in that set.
-3. If any of the minifigs (by item ID) already exist in the file, skip them and do not modify existing records, but make a note of which ones were skipped in the final report.
+3. If any of the minifigs (by item ID) already exist in the file, skip them and do not modify existing records, but make a note of which ones were skipped in
+   the final report.
 4. Follow all repository conventions from the skill and its references.
 5. Never auto-add date values; new entries must use `"dates": []`.
 6. For CMF sets, use sub-set description names and common searchable keywords.
-7. Validate JSON before finishing.
+7. Verify each CMF minifigure ID through its sub-set inventory; never infer it from the sub-set code or a numbering sequence. If BrickLink withholds the
+   inventory, ask for the missing data rather than guessing.
+8. For media-based characters, add a verified original-language actor/voice actor when applicable; omit actor for non-speaking characters unless a vocal
+   performer is credited.
+9. Validate JSON before finishing.
 
 Output requirements:
 1. Summarize exactly which entries were added.
