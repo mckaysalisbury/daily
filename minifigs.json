@@ -5533,11 +5533,14 @@
         {
             "id": "c1e799bb-b2aa-4b33-908c-42ceb80b93cb",
             "name": "Thelonious",
-            "keywords": ["movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Thelonious"],
+            "keywords": [
+                "movies", "DreamWorks", "Shrek", "collectible minifigures", "series 30", "Thelonious", "henchman", "executioner", "mic", "microphone", "sign",
+                "Aawww"
+            ],
             "actor": "Christopher Knights",
             "item": "colshr01",
             "set": 71053,
-            "dates": []
+            "dates": ["2026-10-16"]
         },
         {
             "id": "f43c8d43-0985-4c1e-954d-9fe48ad3503a",
