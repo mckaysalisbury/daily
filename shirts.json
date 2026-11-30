@@ -272,9 +272,9 @@
             "name": "Galactic Senate",
             "style": "polo",
             "text": [],
-            "keywords": ["movies", "Star Wars", "Galactic Senate"],
+            "keywords": ["movies", "Star Wars", "Galactic Senate", "Jedi Council"],
             "images": ["front", "logo"],
-            "dates": ["2021-05-16", "2021-11-21"]
+            "dates": ["2021-05-16", "2021-11-21", "2026-11-01"]
         },
         {
             "id": "eef90e9b-d621-4319-bc32-6c0da9554893",
