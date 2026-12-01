@@ -5639,6 +5639,15 @@
             "item": "colshr12",
             "set": 71053,
             "dates": ["2026-10-14"]
+        },
+        {
+            "id": "2690889b-531f-4745-a5b1-db0866088763",
+            "name": "Bilbo Baggins - Suspenders",
+            "keywords": ["books", "movies", "The Hobbit", "The Lord of the Rings", "Bilbo Baggins", "hobbit", "suspenders"],
+            "actor": "Martin Freeman",
+            "item": "lor029",
+            "set": 79003,
+            "dates": []
         }
     ]
 }
