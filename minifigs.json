@@ -790,7 +790,7 @@
             "keywords": ["movies", "Star Wars", "Luke Skywalker", "lightsaber", "blue lightsaber"],
             "item": "sw0551",
             "set": 75056,
-            "dates": ["2022-11-03"]
+            "dates": ["2022-11-03", "2026-11-24"]
         },
         {
             "id": "8aca6e8a-6c85-47c4-af14-5ed61d9fc861",
@@ -3913,7 +3913,7 @@
             "keywords": ["movies", "Star Wars", "Rebellion", "rebel", "trooper", "helmet"],
             "set": 75245,
             "item": "sw0995",
-            "dates": ["2022-12-16"]
+            "dates": ["2022-12-16", "2026-11-25"]
         },
         {
             "id": "0adb91f5-da81-4eae-9350-23546d8114ae",
