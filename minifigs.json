@@ -806,8 +806,7 @@
             "keywords": ["movies", "Star Wars", "Hoth", "snowtrooper", "backpack", "hood"],
             "item": "sw0463",
             "set": 75056,
-            "dates": [],
-            "notes": "This could have been from an advent calendar that I didn't get all of, or the boys might have it in their bricks somewhere"
+            "dates": ["2026-11-30"]
         },
         {
             "id": "963474b8-0984-4282-a75e-01f7f99afb16",
