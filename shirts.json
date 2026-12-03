@@ -3034,6 +3034,21 @@
             "text": [],
             "keywords": ["Star Trek", "delta"],
             "dates": ["2026-10-12"]
+        },
+        {
+            "id": "6c3b2c90-fcdd-465a-8f5b-d5ec0ed18afa",
+            "name": "Hard Lessons",
+            "text": ["Remedial English", "Me vs I", "Singular Plural Self", "Noun / Verb Order", "Vocabulary"],
+            "keywords": [
+                "school", "English", "grammar", "vocabulary", "desk", "chair", "blackboard",
+                "Star Trek", "Data", "Lieutenant Commander Data",
+                "Yoda", "Star Wars", "lightsaber",
+                "Lord of the Rings", "Gollum", "One Ring", "Smeagol",
+                "Sesame Street", "Cookie Monster", "cookie",
+                "Marvel", "Guardians of the Galaxy", "Groot"
+            ],
+            "source": "https://shirt.woot.com/offers/hard-lessons",
+            "dates": ["2026-11-06"]
         }
     ]
 }
