@@ -3052,6 +3052,20 @@
             ],
             "source": "https://shirt.woot.com/offers/hard-lessons",
             "dates": ["2026-11-06"]
+        },
+        {
+            "id": "ca3db08d-2096-43b1-afae-1d0785c1f1c6",
+            "name": "SAINTCon 2026",
+            "text": ["SAINTCon"],
+            "keywords": ["SAINTCon", "convention", "swag", "shirt"],
+            "dates": []
+        },
+        {
+            "id": "6a632ecf-1d86-4269-9314-ea59e67e66d4",
+            "name": "SAINTCon Speaker 2026",
+            "text": ["SAINTCon", "Speaker"],
+            "keywords": ["SAINTCon", "convention", "swag", "shirt"],
+            "dates": ["2026-11-17"]
         }
     ]
 }
