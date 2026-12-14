@@ -830,10 +830,10 @@
             "id": "b2822f8d-f0b6-4300-bcf7-b521cf446b34",
             "name": "Astromech Droid, Christmas",
             "shape": "character",
-            "keywords": ["movies", "Star Wars", "droid", "Christmas", "holiday", "Christmas Tree"],
+            "keywords": ["movies", "Star Wars", "droid", "Christmas", "holiday", "Christmas Tree", "R2-D2"],
             "item": "sw0598",
             "set": 75056,
-            "dates": ["2022-12-13", "2024-09-05"]
+            "dates": ["2022-12-13", "2024-09-05", "2026-12-11"]
         },
         {
             "id": "6738dcfa-c873-4590-9c80-c140164cdf1e",
