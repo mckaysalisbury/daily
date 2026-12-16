@@ -683,10 +683,10 @@
         {
             "id": "01283101-0cfc-49df-acbc-10161808234e",
             "name": "Festive Poe Dameron",
-            "keywords": ["Star Wars", "Christmas"],
+            "keywords": ["Star Wars", "Christmas", "sweater", "ugly sweater", "Poe Dameron", "resistance", "mug", "blaster", "BB-8"],
             "item": "sw1117",
             "set": 75279,
-            "dates": ["2021-08-03", "2024-10-03"]
+            "dates": ["2021-08-03", "2024-10-03", "2026-12-16"]
         },
         {
             "id": "fcdef04c-4eac-48fe-a360-54c03f12226b",
