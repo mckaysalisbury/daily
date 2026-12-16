@@ -5647,6 +5647,31 @@
             "item": "lor029",
             "set": 79003,
             "dates": ["2026-11-05"]
+        },
+        {
+            "id": "e7fd1860-6c66-429c-bd78-dacf1801db83",
+            "name": "Din Grogu / The Child / 'Baby Yoda' - Long Robe",
+            "keywords": ["Star Wars", "television", "The Mandalorian", "Din Grogu", "Grogu", "The Child", "Baby Yoda", "robe"],
+            "item": "sw1520",
+            "set": 75444,
+            "dates": []
+        },
+        {
+            "id": "9756ea91-1067-495c-8b4b-8095f78d6094",
+            "name": "Imperial Remnant AT-RT Driver",
+            "keywords": ["Star Wars", "television", "The Mandalorian", "Imperial Remnant", "AT-RT", "driver", "pilot"],
+            "item": "sw1521",
+            "set": 75444,
+            "dates": []
+        },
+        {
+            "id": "6d9a8fb4-5fce-4a32-8b4b-8095f78d6094",
+            "name": "The Mandalorian / Din Djarin / 'Mando' - Silver Beskar Armor, Jetpack, Printed Head, Reddish Brown and Dark Silver Knee Pads",
+            "keywords": ["Star Wars", "television", "The Mandalorian", "Din Djarin", "Mando", "Mandalorian", "beskar", "armor", "jetpack"],
+            "actor": "Pedro Pascal",
+            "item": "sw1519",
+            "set": 75444,
+            "dates": []
         }
     ]
 }
