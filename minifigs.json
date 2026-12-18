@@ -760,11 +760,10 @@
         {
             "id": "18bfd06f-0b31-497f-8b7d-e7717617b996",
             "name": "BB-8 with Santa Hat",
-            "keywords": ["movies", "Star Wars"],
-            "notes": "Came with snowboard",
+            "keywords": ["movies", "Star Wars", "Christmas", "BB-8", "droid", "Santa hat", "snownboard"],
             "item": "sw0874",
             "set": 75184,
-            "dates": ["2021-08-04", "2022-10-26", "2024-10-02"]
+            "dates": ["2021-08-04", "2022-10-26", "2024-10-02", "2026-12-17"]
         },
         {
             "id": "6d980ef9-e058-435f-a6de-addb6a0a09d9",
