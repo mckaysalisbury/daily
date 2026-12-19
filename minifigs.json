@@ -675,10 +675,10 @@
             "id": "7e61ddb4-5b6c-4f81-a413-9bcfe257e679",
             "name": "D-O with Santa Hat",
             "shape": "item",
-            "keywords": ["Star Wars", "Christmas", "droid"],
+            "keywords": ["Star Wars", "Christmas", "droid", "D-O", "Santa hat"],
             "item": "sw1118",
             "set": 75279,
-            "dates": ["2021-07-30", "2024-10-08"]
+            "dates": ["2021-07-30", "2024-10-08", "2026-12-18"]
         },
         {
             "id": "01283101-0cfc-49df-acbc-10161808234e",
